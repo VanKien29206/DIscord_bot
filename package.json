@@ -1,0 +1,30 @@
+{
+  "scripts": {
+    "sync:pokemon": "node scripts/sync-pokemon-data.js",
+    "sync:pokemon:151": "node scripts/sync-pokemon-data.js 151 0",
+    "sync:pokemon:386": "node scripts/sync-pokemon-data.js 386 0"
+  },
+  "dependencies": {
+    "@discordjs/opus": "^0.10.0",
+    "@discordjs/voice": "^0.19.1",
+    "@ffmpeg-installer/ffmpeg": "^1.1.0",
+    "@snazzah/davey": "^0.1.10",
+    "axios": "^1.13.6",
+    "canvas": "^3.2.0",
+    "discord.js": "^14.18.0",
+    "discord.js-minesweeper": "^1.1.0",
+    "dotenv": "^16.4.7",
+    "express": "^5.1.0",
+    "ffmpeg-static": "^5.3.0",
+    "fluent-ffmpeg": "^2.1.3",
+    "fs-extra": "^11.3.0",
+    "mysql2": "^3.14.1",
+    "node-cron": "^3.0.3",
+    "node-fetch": "^3.3.2",
+    "opusscript": "^0.0.8",
+    "play-dl": "^1.9.7",
+    "shuffle-array": "^1.0.1",
+    "sodium-native": "^5.1.0",
+    "youtube-sr": "^4.3.12"
+  }
+}
